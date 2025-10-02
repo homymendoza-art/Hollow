@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Full Screen Embedded Video</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+        }
+        body {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .video-container {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+            flex: 1 0 auto;
+        }
+        .video-container iframe,
+        .video-container video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            border: none;
+        }
+        .bottom-link {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            left: auto;
+            width: auto;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 10px;
+            z-index: 2;
+        }
+        .bottom-link a img {
+            height: 50px;
+            width: auto;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="video-container">
+    
+
+        <video src="Scroll.mp4" controls autoplay></video>
+    
+    </div>
+    <div class="bottom-link">
+        <a href="https://www.dndbeyond.com/campaigns/join/69770654008347159" target="_blank">
+            <img src="seal.png" alt="Link Image">
+        </a>
+
+
+        <a href="https://discord.com/channels/1406768207838314558/1406768208718856324" target="_blank">
+            <img src="seal.png" alt="Link Image">
+        </a>
+    </div>
+</body>
+</html>
